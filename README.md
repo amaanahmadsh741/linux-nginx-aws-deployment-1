@@ -105,7 +105,7 @@ Use the following beginner lab configuration when launching the EC2 instance:
 
 | Setting | Configuration |
 |---|---|
-| Instance name | `Linux nginix-aws-deployment-1` |
+| Instance name | `DevOps-Project-01` |
 | AMI | Ubuntu Server 24.04 LTS |
 | Region | Asia Pacific (Mumbai) — `ap-south-1` |
 | Instance type | `t3.micro` |
@@ -261,8 +261,8 @@ Press `q` to exit the status screen.
 The website source lives in the `website/` folder of this repository. First [publish the project to GitHub](#-publish-the-project-on-github), then run these commands on the EC2 server:
 
 ```bash
-git clone https://github.com/amaanahmadsh741/linux-nginx-aws-deployment-1.git
-cd linux-nginx-aws-deployment-1
+git clone https://github.com/amaanahmadsh741/nginx-aws-deployment-1.git
+cd nginx-aws-deployment-1
 bash scripts/install-nginx.sh
 ```
 
@@ -320,7 +320,7 @@ This indicates that the HTTP request succeeded.
 The repository should follow this structure:
 
 ```text
-linux-nginx-aws-deployment-1/
+nginx-aws-deployment-1/
 │
 ├── website/
 │   ├── index.html
@@ -356,7 +356,7 @@ Create a new public repository with these details:
 
 | Setting | Value |
 |---|---|
-| Repository name | `linux-nginx-aws-deployment-1` |
+| Repository name | `nginx-aws-deployment-1` |
 | Description | My first DevOps project using Linux, AWS EC2 and Nginx |
 | Visibility | Public |
 | Add README | Leave unchecked if following the local README workflow |
@@ -367,8 +367,8 @@ Create a new public repository with these details:
 Run these commands in Windows PowerShell:
 
 ```powershell
-mkdir linux-nginx-aws-deployment-1
-cd linux-nginx-aws-deployment-1
+mkdir nginx-aws-deployment-1
+cd nginx-aws-deployment-1
 
 mkdir website, scripts, screenshots
 ```
@@ -510,13 +510,13 @@ git branch -M main
 Copy the HTTPS URL of your GitHub repository. It will look like this:
 
 ```text
-https://github.com/amaanahmadsh741/linux-nginx-aws-deployment-1.git
+https://github.com/amaanahmadsh741/nginx-aws-deployment-1.git
 ```
 
 Add the remote repository:
 
 ```bash
-git remote add origin https://github.com/amaanahmadsh741/linux-nginx-aws-deployment-1.git
+git remote add origin https://github.com/amaanahmadsh741/nginx-aws-deployment-1.git
 ```
 
 Verify the remote:
