@@ -488,7 +488,7 @@ Configure the name and email you want recorded in commits:
 
 ```bash
 git config --global user.name "Aman Ahmad"
-git config --global user.email "amaanahmadsh741@gmail.com"
+git config --global user.email "YOUR_GITHUB_EMAIL"
 ```
 
 Replace the email placeholder. Commit emails are visible in a public repository, so you can use your GitHub `noreply` address (GitHub → Settings → Emails).
