@@ -105,7 +105,7 @@ Use the following beginner lab configuration when launching the EC2 instance:
 
 | Setting | Configuration |
 |---|---|
-| Instance name | `DevOps-Project-01` |
+| Instance name | `Linux nginix-aws-deployment-1` |
 | AMI | Ubuntu Server 24.04 LTS |
 | Region | Asia Pacific (Mumbai) — `ap-south-1` |
 | Instance type | `t3.micro` |
@@ -261,8 +261,8 @@ Press `q` to exit the status screen.
 The website source lives in the `website/` folder of this repository. First [publish the project to GitHub](#-publish-the-project-on-github), then run these commands on the EC2 server:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/linux-nginx-aws-deployment.git
-cd linux-nginx-aws-deployment
+git clone https://github.com/amaanahmadsh741/linux-nginx-aws-deployment-1.git
+cd linux-nginx-aws-deployment-1
 bash scripts/install-nginx.sh
 ```
 
@@ -320,7 +320,7 @@ This indicates that the HTTP request succeeded.
 The repository should follow this structure:
 
 ```text
-linux-nginx-aws-deployment/
+linux-nginx-aws-deployment-1/
 │
 ├── website/
 │   ├── index.html
@@ -356,7 +356,7 @@ Create a new public repository with these details:
 
 | Setting | Value |
 |---|---|
-| Repository name | `linux-nginx-aws-deployment` |
+| Repository name | `linux-nginx-aws-deployment-1` |
 | Description | My first DevOps project using Linux, AWS EC2 and Nginx |
 | Visibility | Public |
 | Add README | Leave unchecked if following the local README workflow |
@@ -367,8 +367,8 @@ Create a new public repository with these details:
 Run these commands in Windows PowerShell:
 
 ```powershell
-mkdir linux-nginx-aws-deployment
-cd linux-nginx-aws-deployment
+mkdir linux-nginx-aws-deployment-1
+cd linux-nginx-aws-deployment-1
 
 mkdir website, scripts, screenshots
 ```
@@ -396,7 +396,7 @@ Create these files inside the project folder:
             <li><strong>Web Server:</strong> Nginx</li>
             <li><strong>Cloud Platform:</strong> AWS</li>
         </ul>
-        <footer>Built by Amaan Ahmad</footer>
+        <footer>Built by Aman Ahmad</footer>
     </main>
 </body>
 </html>
@@ -487,8 +487,8 @@ git --version
 Configure the name and email you want recorded in commits:
 
 ```bash
-git config --global user.name "Amaan Ahmad"
-git config --global user.email "YOUR-GITHUB-EMAIL"
+git config --global user.name "Aman Ahmad"
+git config --global user.email "amaanahmadsh741@gmail.com"
 ```
 
 Replace the email placeholder. Commit emails are visible in a public repository, so you can use your GitHub `noreply` address (GitHub → Settings → Emails).
@@ -510,13 +510,13 @@ git branch -M main
 Copy the HTTPS URL of your GitHub repository. It will look like this:
 
 ```text
-https://github.com/YOUR-USERNAME/linux-nginx-aws-deployment.git
+https://github.com/amaanahmadsh741/linux-nginx-aws-deployment-1.git
 ```
 
 Add the remote repository:
 
 ```bash
-git remote add origin https://github.com/YOUR-USERNAME/linux-nginx-aws-deployment.git
+git remote add origin https://github.com/amaanahmadsh741/linux-nginx-aws-deployment-1.git
 ```
 
 Verify the remote:
@@ -654,9 +654,7 @@ Mark each task only after you have actually completed and verified it.
 
 ## 👨‍💻 Author
 
-**Amaan Ahmad**
-
-M.Tech — Construction Engineering Management  
+**Aman Ahmad**
 Aspiring DevOps / Cloud Engineer
 
 ---
